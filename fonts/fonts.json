@@ -1,0 +1,60 @@
+{
+  "fonts": [
+    {
+      "name": "Sabae",
+      "file": "Sabae.ttf",
+      "preview": "Sabae.png",
+      "sizeBytes": 87660,
+      "sha256": "4154cba218330989243e42639c8a69222821c00fe6527cba124a212d6330547d"
+    },
+    {
+      "name": "Pauklay",
+      "file": "Pauklay.ttf",
+      "preview": "Pauklay.png",
+      "sizeBytes": 122880,
+      "sha256": "9378ce95eb73f4e6c26c9508762626754638c4eed665b20a31563461f25fd3bb"
+    },
+    {
+      "name": "Sagar",
+      "file": "Sagar.ttf",
+      "preview": "Sagar.png",
+      "sizeBytes": 169108,
+      "sha256": "d520262ea99c545f6554395d369e6c93dba35b8754569251d3d64413653be4ca"
+    },
+    {
+      "name": "Tagu",
+      "file": "Tagu.ttf",
+      "preview": "Tagu.png",
+      "sizeBytes": 72476,
+      "sha256": "4a922c783542020ac855722b50b4e58682ed78ba5f193c2c185700b6f3b72f72"
+    },
+    {
+      "name": "ChatuLight",
+      "file": "ChatuLight.ttf",
+      "preview": "ChatuLight.png",
+      "sizeBytes": 96576,
+      "sha256": "ee82dba962d689797221a9139e7b45a2c5103db608ccac9899bb0ff137147a5f"
+    },
+    {
+      "name": "PhikselSmooth",
+      "file": "PhikselSmooth.ttf",
+      "preview": "PhikselSmooth.png",
+      "sizeBytes": 111084,
+      "sha256": "759f85f0e64d71cef30eae81aeaa69985a36c19151e79499886e88a4f68df01e"
+    },
+    {
+      "name": "Waso",
+      "file": "Waso.ttf",
+      "preview": "Waso.png",
+      "sizeBytes": 183224,
+      "sha256": "4f8acd7f05479eb1e82e60e64c706d78dec159ea4b9c6e144803196759f3a3bb"
+    },
+    {
+      "name": "Yinmar",
+      "file": "Yinmar.ttf",
+      "preview": "Yinmar.png",
+      "sizeBytes": 97488,
+      "sha256": "46ddb2e7e4d65a564821d523bd76c7550595ed7a578fdc72c5dfe93cebb91930"
+    }
+  ]
+}
