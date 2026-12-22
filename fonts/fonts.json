@@ -55,6 +55,111 @@
       "preview": "Yinmar.png",
       "sizeBytes": 97488,
       "sha256": "46ddb2e7e4d65a564821d523bd76c7550595ed7a578fdc72c5dfe93cebb91930"
+    },
+    {
+      "name": "Gantgaw",
+      "file": "Gantgaw.ttf",
+      "preview": "Gantgaw.png",
+      "sizeBytes": 89608,
+      "sha256": "bfd44a5ab66d668408f17c7e2ffc4688cdbe4bdee80fb249c822497b7c1b0128"
+    },
+    {
+      "name": "Khyay",
+      "file": "Khyay.ttf",
+      "preview": "Khyay.png",
+      "sizeBytes": 62468,
+      "sha256": "fe0dd2727f9889ae310b1b1e8565a9078f185bcb65d3e05417948667a8426f98"
+    },
+    {
+      "name": "Kuttar",
+      "file": "Kuttar.ttf",
+      "preview": "Kuttar.png",
+      "sizeBytes": 96184,
+      "sha256": "9c064827f31aa98f79efcf4a4bff0f876304c95fb80e5828b90c12b5df89b420"
+    },
+    {
+      "name": "Nayone",
+      "file": "Nayone.ttf",
+      "preview": "Nayone.png",
+      "sizeBytes": 86768,
+      "sha256": "7291e62ec1504b7b2045dc81d1934e370d32a820f60813408da6d48460cb0b4d"
+    },
+    {
+      "name": "Njaun",
+      "file": "Njaun.ttf",
+      "preview": "Njaun.png",
+      "sizeBytes": 79436,
+      "sha256": "ffdda544c507c3b9cf6663ddc47450bc641fc3e6af907107ead5a3b3dc02f4e9"
+    },
+    {
+      "name": "Thuriya",
+      "file": "Thuriya.ttf",
+      "preview": "Thuriya.png",
+      "sizeBytes": 53516,
+      "sha256": "91f3dbba00070702b610e9584ccb6dd8c548b17d726a08a9d009b4ee814378ae"
+    },
+    {
+      "name": "Shan Regular",
+      "file": "Shan-Regular.ttf",
+      "preview": "Shan-Regular.png",
+      "sizeBytes": 117740,
+      "sha256": "310439a29e264bcc9640c8a2fa48ad5c2737e0db906775bacdac7c7e18364228"
+    },
+    {
+      "name": "Shan Black",
+      "file": "Shan-Black.ttf",
+      "preview": "Shan-Black.png",
+      "sizeBytes": 116712,
+      "sha256": "82af4bda608af562fca9e5d74614e2705ed339c3db78db133838b28015aa032b"
+    },
+    {
+      "name": "Shan Black Italic",
+      "file": "Shan-BlackItalic.ttf",
+      "preview": "Shan-BlackItalic.png",
+      "sizeBytes": 121160,
+      "sha256": "7c72df7dfa25a7ba98f9411b575c8c524505f5b1ce34877f87b42a0aa1e2c028"
+    },
+    {
+      "name": "Thai Mali",
+      "file": "Mali.ttf",
+      "preview": "Mali.png",
+      "sizeBytes": 112756,
+      "sha256": "e3212f0f9be130743d32a4f174b7d79628daa5db0d72ca4c63c799ae465597bb"
+    },
+    {
+      "name": "Thai Itim",
+      "file": "Itim.ttf",
+      "preview": "Itim.png",
+      "sizeBytes": 371384,
+      "sha256": "9164d7eb92ca717b53b07193e3445c96782222d24215151b8d2851b576b17645"
+    },
+    {
+      "name": "Thai Sriracha",
+      "file": "Sriracha.ttf",
+      "preview": "Sriracha.png",
+      "sizeBytes": 319896,
+      "sha256": "c3128c30cb21e8724b792586c87059d1b5eceae10d9957ba2ab26c80bbed3669"
+    },
+    {
+      "name": "Thai Charm",
+      "file": "Charm.ttf",
+      "preview": "Charm.png",
+      "sizeBytes": 138160,
+      "sha256": "daae102e411243377016dbeb8cb9d53087d13074064fe79658afa966a9ac330e"
+    },
+    {
+      "name": "Thai Pattaya",
+      "file": "Pattaya.ttf",
+      "preview": "Pattaya.png",
+      "sizeBytes": 420092,
+      "sha256": "02b77f7f5b52e718a91230c8ea153bfe746e1d748dabded4e41d7e6765fa9889"
+    },
+    {
+      "name": "Thai Chonburi",
+      "file": "Chonburi.ttf",
+      "preview": "Chonburi.png",
+      "sizeBytes": 170492,
+      "sha256": "aa0dac4df08af10785ba1dc10121492227f8e4288f0a23d11dd1d1f5a7f6ebfa"
     }
   ]
 }

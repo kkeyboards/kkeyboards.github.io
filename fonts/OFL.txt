@@ -32,6 +32,54 @@ Yinmar.ttf
 Copyright (c) 2014, Danh Hong (www.khmertype.org),
 with Reserved Font Name Myanmar Yinmar.
 
+Gantgaw.ttf
+Copyright (c) 2014, Danh Hong (www.khmertype.org). Copyright (c) 2011, TypeTogether (www.type-together.com), with Reserved Font Names "Bree" and "Bree Serif"
+
+Khyay.ttf
+Copyright (c) 2015, Danh Hong (www.khmertype.org),
+with Reserved Font Name Myanmar Khyay.
+
+Kuttar.ttf
+Copyright (c) 2014, Danh Hong (www.khmertype.org),
+with Reserved Font Name Myanmar Kuttar.
+
+Nayone.ttf
+Copyright (c) 2015, Danh Hong (www.khmertype.org),
+with Reserved Font Name Myanmar Nayone.
+
+Njaun.ttf
+Copyright (c) 2014, Danh Hong (www.khmertype.org),
+with Reserved Font Name Myanmar Njaun.
+
+Thuriya.ttf
+Copyright (c) 2015, Danh Hong (www.khmertype.org),
+with Reserved Font Name Myanmar Thuriya.
+
+Shan fonts, https://github.com/ShanFont/ShanFont
+
+Shan-Regular.ttf, Shan-Black.ttf, Shan-BlackItalic.ttf
+Copyright 2026 The Shan Font Project Authors (https://github.com/shanfont/shanfont)
+
+Thai fonts by Cadson Demak, https://github.com/google/fonts
+
+Mali.ttf
+Copyright 2018 The Mali Project Authors (https://github.com/cadsondemak/Mali)
+
+Itim.ttf
+Copyright (c) 2015, Cadson Demak (info@cadsondemak.com), Copyright (c) 2014, Pablo Impallari (www.impallari.com|impallari@gmail.com)
+
+Sriracha.ttf
+Copyright (c) 2015, Cadson Demak (info@cadsondemak.com), Copyright (c) 2014, Pablo Impallari (www.impallari.com|impallari@gmail.com)
+
+Charm.ttf
+Copyright 2018 The Charm Project Authors (https://github.com/cadsondemak/charm)
+
+Pattaya.ttf
+Copyright (c) 2015, Cadson Demak (info@cadsondemak.com), Copyright (c) 2010, Pablo Impallari (www.impallari.com|impallari@gmail.com), Copyright (c) 2010, 2011, Alexei Vanyashin (www.cyreal.org|a@cyreal.org), with Reserved Font Name Lobster.
+
+Chonburi.ttf
+Copyright (c) 2015, Cadson Demak (info@cadsondemak.com)
+
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
 http://scripts.sil.org/OFL
