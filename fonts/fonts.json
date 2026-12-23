@@ -2,6 +2,7 @@
   "fonts": [
     {
       "name": "Sabae",
+      "type": "Myanmar",
       "file": "Sabae.ttf",
       "preview": "Sabae.png",
       "sizeBytes": 87660,
@@ -9,6 +10,7 @@
     },
     {
       "name": "Pauklay",
+      "type": "Myanmar",
       "file": "Pauklay.ttf",
       "preview": "Pauklay.png",
       "sizeBytes": 122880,
@@ -16,6 +18,7 @@
     },
     {
       "name": "Sagar",
+      "type": "Myanmar",
       "file": "Sagar.ttf",
       "preview": "Sagar.png",
       "sizeBytes": 169108,
@@ -23,6 +26,7 @@
     },
     {
       "name": "Tagu",
+      "type": "Myanmar",
       "file": "Tagu.ttf",
       "preview": "Tagu.png",
       "sizeBytes": 72476,
@@ -30,6 +34,7 @@
     },
     {
       "name": "ChatuLight",
+      "type": "Myanmar",
       "file": "ChatuLight.ttf",
       "preview": "ChatuLight.png",
       "sizeBytes": 96576,
@@ -37,6 +42,7 @@
     },
     {
       "name": "PhikselSmooth",
+      "type": "Myanmar",
       "file": "PhikselSmooth.ttf",
       "preview": "PhikselSmooth.png",
       "sizeBytes": 111084,
@@ -44,6 +50,7 @@
     },
     {
       "name": "Waso",
+      "type": "Myanmar",
       "file": "Waso.ttf",
       "preview": "Waso.png",
       "sizeBytes": 183224,
@@ -51,6 +58,7 @@
     },
     {
       "name": "Yinmar",
+      "type": "Myanmar",
       "file": "Yinmar.ttf",
       "preview": "Yinmar.png",
       "sizeBytes": 97488,
@@ -58,6 +66,7 @@
     },
     {
       "name": "Gantgaw",
+      "type": "Myanmar",
       "file": "Gantgaw.ttf",
       "preview": "Gantgaw.png",
       "sizeBytes": 89608,
@@ -65,6 +74,7 @@
     },
     {
       "name": "Khyay",
+      "type": "Myanmar",
       "file": "Khyay.ttf",
       "preview": "Khyay.png",
       "sizeBytes": 62468,
@@ -72,6 +82,7 @@
     },
     {
       "name": "Kuttar",
+      "type": "Myanmar",
       "file": "Kuttar.ttf",
       "preview": "Kuttar.png",
       "sizeBytes": 96184,
@@ -79,6 +90,7 @@
     },
     {
       "name": "Nayone",
+      "type": "Myanmar",
       "file": "Nayone.ttf",
       "preview": "Nayone.png",
       "sizeBytes": 86768,
@@ -86,6 +98,7 @@
     },
     {
       "name": "Njaun",
+      "type": "Myanmar",
       "file": "Njaun.ttf",
       "preview": "Njaun.png",
       "sizeBytes": 79436,
@@ -93,6 +106,7 @@
     },
     {
       "name": "Thuriya",
+      "type": "Myanmar",
       "file": "Thuriya.ttf",
       "preview": "Thuriya.png",
       "sizeBytes": 53516,
@@ -100,6 +114,7 @@
     },
     {
       "name": "Shan Regular",
+      "type": "Shan",
       "file": "Shan-Regular.ttf",
       "preview": "Shan-Regular.png",
       "sizeBytes": 117740,
@@ -107,6 +122,7 @@
     },
     {
       "name": "Shan Black",
+      "type": "Shan",
       "file": "Shan-Black.ttf",
       "preview": "Shan-Black.png",
       "sizeBytes": 116712,
@@ -114,6 +130,7 @@
     },
     {
       "name": "Shan Black Italic",
+      "type": "Shan",
       "file": "Shan-BlackItalic.ttf",
       "preview": "Shan-BlackItalic.png",
       "sizeBytes": 121160,
@@ -121,6 +138,7 @@
     },
     {
       "name": "Thai Mali",
+      "type": "Thai",
       "file": "Mali.ttf",
       "preview": "Mali.png",
       "sizeBytes": 112756,
@@ -128,6 +146,7 @@
     },
     {
       "name": "Thai Itim",
+      "type": "Thai",
       "file": "Itim.ttf",
       "preview": "Itim.png",
       "sizeBytes": 371384,
@@ -135,6 +154,7 @@
     },
     {
       "name": "Thai Sriracha",
+      "type": "Thai",
       "file": "Sriracha.ttf",
       "preview": "Sriracha.png",
       "sizeBytes": 319896,
@@ -142,6 +162,7 @@
     },
     {
       "name": "Thai Charm",
+      "type": "Thai",
       "file": "Charm.ttf",
       "preview": "Charm.png",
       "sizeBytes": 138160,
@@ -149,6 +170,7 @@
     },
     {
       "name": "Thai Pattaya",
+      "type": "Thai",
       "file": "Pattaya.ttf",
       "preview": "Pattaya.png",
       "sizeBytes": 420092,

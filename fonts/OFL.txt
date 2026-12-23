@@ -1,4 +1,6 @@
 Myanmar fonts by Danh Hong, https://github.com/khmertype
+Published there under the SIL Open Font License 1.1 below; the font files themselves
+name the Apache License, Version 2.0, copied in Apache-2.0.txt.
 
 Sabae.ttf
 Copyright (c) 2014, Danh Hong (www.khmertype.org),
