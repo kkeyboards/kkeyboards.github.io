@@ -1,5 +1,107 @@
 [
         {
+            "name": "Merry Christmas",
+            "size": "139 kB",
+            "data": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/merry_christmas.zip",
+            "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/merry_christmas.jpg"
+        },
+        {
+            "name": "Gingerbread Christmas",
+            "size": "134 kB",
+            "data": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/gingerbread_christmas.zip",
+            "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/gingerbread_christmas.jpg"
+        },
+        {
+            "name": "Santa Suit",
+            "size": "112 kB",
+            "data": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/santa_suit.zip",
+            "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/santa_suit.jpg"
+        },
+        {
+            "name": "Christmas Ornaments",
+            "size": "157 kB",
+            "data": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/christmas_ornaments.zip",
+            "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/christmas_ornaments.jpg"
+        },
+        {
+            "name": "Kawaii Christmas",
+            "size": "136 kB",
+            "data": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/kawaii_christmas.zip",
+            "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/kawaii_christmas.jpg"
+        },
+        {
+            "name": "RGB Gamer",
+            "size": "155 kB",
+            "data": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/rgb_gamer.zip",
+            "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/rgb_gamer.jpg"
+        },
+        {
+            "name": "Pixel Quest",
+            "size": "50 kB",
+            "data": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/pixel_quest.zip",
+            "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/pixel_quest.jpg"
+        },
+        {
+            "name": "Battle Zone",
+            "size": "122 kB",
+            "data": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/battle_zone.zip",
+            "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/battle_zone.jpg"
+        },
+        {
+            "name": "Dragon Fire",
+            "size": "164 kB",
+            "data": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/dragon_fire.zip",
+            "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/dragon_fire.jpg"
+        },
+        {
+            "name": "Cyber Strike",
+            "size": "102 kB",
+            "data": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/cyber_strike.zip",
+            "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/cyber_strike.jpg"
+        },
+        {
+            "name": "Liquid Glass",
+            "size": "99 kB",
+            "data": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/liquid_glass.zip",
+            "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/liquid_glass.jpg"
+        },
+        {
+            "name": "Liquid Glass Dark",
+            "size": "117 kB",
+            "data": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/liquid_glass_dark.zip",
+            "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/liquid_glass_dark.jpg"
+        },
+        {
+            "name": "Fireworks",
+            "size": "400 kB",
+            "data": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/fireworks.zip",
+            "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/fireworks.jpg"
+        },
+        {
+            "name": "Bagan Balloons",
+            "size": "260 kB",
+            "data": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/bagan_balloons.zip",
+            "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/bagan_balloons.jpg"
+        },
+        {
+            "name": "Rainy Night",
+            "size": "317 kB",
+            "data": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/rainy_night.zip",
+            "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/rainy_night.jpg"
+        },
+        {
+            "name": "Rose Gold Marble",
+            "size": "190 kB",
+            "data": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/rose_marble.zip",
+            "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/rose_marble.jpg"
+        },
+        {
+            "name": "Padauk",
+            "size": "279 kB",
+            "data": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/padauk.zip",
+            "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/padauk.jpg"
+        },
+        {
             "name": "Golden Pagoda",
             "size": "196 kB",
             "data": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/themes/golden_pagoda.zip",
