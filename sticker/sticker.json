@@ -52,5 +52,59 @@
     "type": "png",
     "creator": "",
     "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/sticker/14/1.png"
+  },
+  {
+    "name": "3D Elephant",
+    "size": "4.9 MB",
+    "stickerid": 15,
+    "item": 24,
+    "type": "png",
+    "creator": "",
+    "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/sticker/15/1.png"
+  },
+  {
+    "name": "3D Puppy",
+    "size": "4.4 MB",
+    "stickerid": 16,
+    "item": 24,
+    "type": "png",
+    "creator": "",
+    "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/sticker/16/1.png"
+  },
+  {
+    "name": "3D Bunny",
+    "size": "3.6 MB",
+    "stickerid": 17,
+    "item": 24,
+    "type": "png",
+    "creator": "",
+    "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/sticker/17/1.png"
+  },
+  {
+    "name": "3D Owl",
+    "size": "5.0 MB",
+    "stickerid": 18,
+    "item": 24,
+    "type": "png",
+    "creator": "",
+    "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/sticker/18/1.png"
+  },
+  {
+    "name": "3D Panda",
+    "size": "3.7 MB",
+    "stickerid": 19,
+    "item": 24,
+    "type": "png",
+    "creator": "",
+    "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/sticker/19/1.png"
+  },
+  {
+    "name": "3D Duck",
+    "size": "4.2 MB",
+    "stickerid": 20,
+    "item": 24,
+    "type": "png",
+    "creator": "",
+    "img": "https://raw.githubusercontent.com/kkeyboards/kkeyboards.github.io/master/sticker/20/1.png"
   }
 ]
