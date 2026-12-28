@@ -139,6 +139,15 @@ body {
 .g4 { background: linear-gradient(160deg, #8a7cf0, #5b34a8); }
 .g5 { background: linear-gradient(160deg, #2faf6e, #134a31); }
 
+/* ---------- LANGUAGES ---------- */
+.langs { padding: clamp(24px, 4vw, 48px) 0 0; }
+.langs__list { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 64px; margin-top: 28px; }
+.lang { border-top: 1px solid #dfe6e1; padding: 22px 0 26px; }
+.lang__name { font-size: 1.2rem; font-weight: 600; line-height: 1.6; }
+.lang__name span { color: var(--green-600); font-weight: 400; margin-left: 8px; }
+.lang p { color: var(--ink-soft); max-width: 30rem; }
+.langs__note { color: var(--ink-soft); font-size: 0.85rem; }
+
 /* ---------- SHOWCASE ---------- */
 .showcase { background: var(--cream-2); padding: clamp(64px, 9vw, 110px) 0; }
 .showcase__head { text-align: center; display: flex; flex-direction: column; align-items: center; }
@@ -187,10 +196,22 @@ body {
   border-bottom: 1px solid transparent; transition: border-color 0.15s ease;
 }
 .footer__links a:hover { border-color: var(--ink); }
+.social { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.social__link {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 20px;
+  border: 1px solid #e6e6e6; border-radius: 999px;
+  color: var(--ink); text-decoration: none; font-weight: 500; font-size: 0.95rem;
+  transition: border-color 0.15s ease;
+}
+.social__link:hover, .social__link:focus-visible { border-color: var(--ink); }
+.social__link svg { width: 20px; height: 20px; }
+.footer__note { max-width: 34rem; font-size: 0.9rem; }
+.footer__note a { color: var(--ink); }
 .footer__copy { font-size: 0.85rem; opacity: 0.85; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 860px) {
+  .langs__list { grid-template-columns: 1fr; }
   .hero__inner { grid-template-columns: 1fr; text-align: center; gap: 30px; }
   .hero__text { display: flex; flex-direction: column; align-items: center; }
   .lead { text-align: center; }
