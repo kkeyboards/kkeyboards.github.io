@@ -1,10 +1,10 @@
 {
- "version": 4,
- "file": "shan-4.bin",
- "size": 21033710,
- "sha256": "548b2aa80dfd7dfec2041fd733ec4822cc1c5516319c205aed576b1bec8a3303",
- "note": "လူ ၁၃ ယောက်ရဲ့ အသံ ၂ နာရီကျော်နဲ့ သင်ထားတဲ့ model",
- "minutes": 134,
- "trained": "2026-12-30",
+ "version": 5,
+ "file": "shan-5.bin",
+ "size": 21034336,
+ "sha256": "be53775b3db06a1e576a827effadbed71223cd9c8343c67ba0c4e50bd28c53dd",
+ "note": "လူ ၂၀ ရဲ့ အသံ ၆ နာရီကျော်နဲ့ သင်ထားတဲ့ model",
+ "minutes": 400,
+ "trained": "2026-12-31",
  "format": 1
 }
