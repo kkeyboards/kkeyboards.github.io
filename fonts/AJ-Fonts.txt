@@ -1,0 +1,8 @@
+AJ fonts by Jao Kunheing, https://www.ajfont.com/
+
+AJ00.ttf, AJ04.ttf, AJ13.ttf, AJKunheing11.ttf
+Copyright (c) 2024 Jao Kunheing. All rights reserved.
+
+These four fonts are offered free of charge in the K Keyboard Font Store.
+They are not under the SIL Open Font License or the Apache License.
+For any other use, please contact the maker through the website above.
