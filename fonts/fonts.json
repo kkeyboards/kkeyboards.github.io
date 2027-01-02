@@ -68,7 +68,7 @@
       "name": "Gantgaw",
       "type": "Myanmar",
       "file": "Gantgaw.ttf",
-      "preview": "Gantgaw.png",
+      "preview": "Gantgaw-2.png",
       "sizeBytes": 89608,
       "sha256": "bfd44a5ab66d668408f17c7e2ffc4688cdbe4bdee80fb249c822497b7c1b0128"
     },
@@ -113,30 +113,6 @@
       "sha256": "91f3dbba00070702b610e9584ccb6dd8c548b17d726a08a9d009b4ee814378ae"
     },
     {
-      "name": "AJ 00",
-      "type": "Myanmar",
-      "file": "AJ00.ttf",
-      "preview": "AJ00.png",
-      "sizeBytes": 264764,
-      "sha256": "f5aec29cfa056643c3f16f37c0eb09ca60cdfac26679cbc2930711bca5017a73"
-    },
-    {
-      "name": "AJ 04",
-      "type": "Myanmar",
-      "file": "AJ04.ttf",
-      "preview": "AJ04.png",
-      "sizeBytes": 114824,
-      "sha256": "d88e2228973a870f2e29538a8e90e30844d6590e10ae1360368b4bced3ebefe3"
-    },
-    {
-      "name": "AJ 13",
-      "type": "Myanmar",
-      "file": "AJ13.ttf",
-      "preview": "AJ13.png",
-      "sizeBytes": 161812,
-      "sha256": "06c242a0074162415e449a35524c3c79b4b161dad763f243d8d25b10966fa5f4"
-    },
-    {
       "name": "Shan Regular",
       "type": "Shan",
       "file": "Shan-Regular.ttf",
@@ -161,10 +137,34 @@
       "sha256": "7c72df7dfa25a7ba98f9411b575c8c524505f5b1ce34877f87b42a0aa1e2c028"
     },
     {
-      "name": "AJ Kunheing 11",
+      "name": "AJ 00 - Jao Kunheing",
+      "type": "Shan",
+      "file": "AJ00.ttf",
+      "preview": "AJ00-2.png",
+      "sizeBytes": 264764,
+      "sha256": "f5aec29cfa056643c3f16f37c0eb09ca60cdfac26679cbc2930711bca5017a73"
+    },
+    {
+      "name": "AJ 04 - Jao Kunheing",
+      "type": "Shan",
+      "file": "AJ04.ttf",
+      "preview": "AJ04-2.png",
+      "sizeBytes": 114824,
+      "sha256": "d88e2228973a870f2e29538a8e90e30844d6590e10ae1360368b4bced3ebefe3"
+    },
+    {
+      "name": "AJ 13 - Jao Kunheing",
+      "type": "Shan",
+      "file": "AJ13.ttf",
+      "preview": "AJ13-2.png",
+      "sizeBytes": 161812,
+      "sha256": "06c242a0074162415e449a35524c3c79b4b161dad763f243d8d25b10966fa5f4"
+    },
+    {
+      "name": "AJ Kunheing 11 - Jao Kunheing",
       "type": "Shan",
       "file": "AJKunheing11.ttf",
-      "preview": "AJKunheing11.png",
+      "preview": "AJKunheing11-2.png",
       "sizeBytes": 147504,
       "sha256": "ae3adf35fa65f5e9eaa313e90536b1398ca581d4cd31a581db6f18425a14a6f0"
     },
